@@ -1,0 +1,7 @@
+build/
+*.r1cs
+*.wasm
+*.sym
+*.zkey
+*.ptau
+node_modules/
